@@ -28,8 +28,7 @@ form.addEventListener("submit", (e) => {
   const x_turning_point = -b / (2 * a);
   const y_truning_point = (4 * a * c - b * b) / (4 * a);
 
-  console.log('The solutions are: ', solution_one, solution_two);
-
+  console.log("The solutions are: ", solution_one, solution_two);
 
   if (a == 0) {
     document.querySelector(
@@ -37,17 +36,24 @@ form.addEventListener("submit", (e) => {
     ).innerHTML = `a = 0 so the equation is unsolvable`;
   } else {
     document.querySelector(".part1").innerHTML = `
-        The solution to the equation is ${solution_one} and ${solution_two}
+        The quadratic equation is:
+
+
+        <math display="block"> <mrow> <mi>${a}</mi> <msup> <mi>x</mi> <mn>2</mn> </msup> <mo>+</mo> <mi>${b}</mi> <mi>x</mi> <mo>+</mo> <mi>${c}</mi> <mo>=</mo> <mn>0</mn> </mrow> </math>
+
+
        `;
 
     document.querySelector(".part2").innerHTML = `
-        The turning point is (${x_turning_point} , ${y_truning_point})
+        The solutions to the equation are: ${solution_one} and ${solution_two}
        `;
 
     document.querySelector(".part3").innerHTML = `
-        The line of symmetry is x = ${x_turning_point}`;
+        The turning point is (${x_turning_point} , ${y_truning_point})
+    `;
 
     document.querySelector(".part4").innerHTML = `
+    The line of symmetry is x = ${x_turning_point}
         `;
 
     document.querySelector(".part5").innerHTML = `
