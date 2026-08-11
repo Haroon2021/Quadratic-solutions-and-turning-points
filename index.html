@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Quadratic Equation Solver</title>
+</head>
+
+<body>
+
+    <p>
+        This is a quadratic equation solver.
+        It tells teh solutions and the turning points of hte equation.
+        Please input values for a, b and c.
+        Your equation needs to be in the form:
+    </p>
+
+    <math display="block">
+        <mrow>
+            <mi>a</mi>
+            <msup>
+                <mi>x</mi>
+                <mn>2</mn>
+            </msup>
+            <mo>+</mo>
+            <mi>b</mi>
+            <mi>x</mi>
+            <mo>+</mo>
+            <mi>c</mi>
+            <mo>=</mo>
+            <mn>0</mn>
+        </mrow>
+    </math>
+
+    <br>
+
+    <form>
+
+        <label for="aforlinearequation">
+            Value for a
+        </label>
+
+        <input
+            type="text"
+            id="aforlinearequation"
+            name="a"
+        />
+
+        <br><br>
+
+        <label for="bforlinearequation">
+            Value for b
+        </label>
+
+        <input
+            type="text"
+            id="bforlinearequation"
+            name="b"
+        />
+
+        <br><br>
+
+        <label for="cforlinearequation">
+            Value for c
+        </label>
+
+        <input
+            type="text"
+            id="cforlinearequation"
+            name="c"
+        />
+
+        <br><br>
+
+        <button type="submit" id="calculateButton">
+            Calculate
+        </button>
+
+    </form>
+
+    <hr>
+
+    <!-- JavaScript will put the solution here -->
+    <div id="part1" class="part1"></div>
+    <div id="part2" class="part2"></div>
+    <div id="part3" class="part3"></div>
+    <div id="part4" class="part4"></div>
+    <div id="part5" class="part5"></div>
+    <div id="part6" class="part6"></div>
+
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>
+
