@@ -63,6 +63,7 @@ form.addEventListener("submit", (e) => {
         `;
 
     document.querySelector(".part5").innerHTML = `
+    The y-intercept is ${c}
         `;
 
     document.querySelector(".part6").innerHTML = `
