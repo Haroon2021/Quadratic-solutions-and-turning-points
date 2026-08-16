@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 
     <title>Quadratic Equation Solver</title>
 </head>
@@ -39,46 +40,25 @@
 
     <form>
 
-        <label for="aforlinearequation">
-            Value for a
-        </label>
-
-        <input
-            type="text"
-            id="aforlinearequation"
-            name="a"
-        />
-
-        <br><br>
-
-        <label for="bforlinearequation">
-            Value for b
-        </label>
-
-        <input
-            type="text"
-            id="bforlinearequation"
-            name="b"
-        />
-
-        <br><br>
-
-        <label for="cforlinearequation">
-            Value for c
-        </label>
-
-        <input
-            type="text"
-            id="cforlinearequation"
-            name="c"
-        />
-
-        <br><br>
-
+        <div class="input-group">
+            <label for="aforlinearequation">Value for a</label>
+            <input type="number" id="aforlinearequation" name="a" step="any">
+        </div>
+    
+        <div class="input-group">
+            <label for="bforlinearequation">Value for b</label>
+            <input type="number" id="bforlinearequation" name="b" step="any">
+        </div>
+    
+        <div class="input-group">
+            <label for="cforlinearequation">Value for c</label>
+            <input type="number" id="cforlinearequation" name="c" step="any">
+        </div>
+    
         <button type="submit" id="calculateButton">
             Calculate
         </button>
-
+    
     </form>
 
     <hr>
@@ -90,6 +70,8 @@
     <div id="part4" class="part4"></div>
     <div id="part5" class="part5"></div>
     <div id="part6" class="part6"></div>
+
+    <div class="errorhanger"></div>
 
     <script src="app.js" defer></script>
 
