@@ -46,7 +46,7 @@ form.addEventListener("submit", (e) => {
        `;
 
     document.querySelector(".part2").innerHTML = `
-        The solutions to the equation are: ${solution_one} and ${solution_two}
+        The solutions to the equation are: x<sub>1</sub> = ${solution_one} and x<sub>2</sub> = ${solution_two}
         <br>
         <br>
        `;
